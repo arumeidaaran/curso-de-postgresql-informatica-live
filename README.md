@@ -27,8 +27,8 @@ Repositorio de archivos SQL desarrollados durante el curso de PostgreSQL de Info
 
 ## Copia de seguridad
 
-El archivo [tb_trigger-backup-final-curso.backup](trigger-backup-final-curso.backup) corresponde a una copia de seguridad de la tabla triger generada al finalizar el curso acompañando al profesor.
-El archivo [server-backup-final-curso.backup](trigger-backup-final-curso.backup) corresponde a una copia de seguridad de PostgreSQL de todas las tablas que fue generada al finalizar el curso para la replicación de este contenido.
+El archivo [tb_trigger-backup-final-curso.backup](tb_trigger-backup-final-curso.backup) corresponde a una copia de seguridad de la tabla triger generada al finalizar el curso acompañando al profesor.
+El archivo [server-backup-final-curso.backup](server-backup-final-curso.backup) corresponde a una copia de seguridad de PostgreSQL de todas las tablas que fue generada al finalizar el curso para la replicación de este contenido.
 
 ## Ejecución de los ejercicios
 
